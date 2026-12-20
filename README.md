@@ -1,18 +1,17 @@
-## Hi There 👋
+### Eli
 
-Not much here. Just a dude who likes to code!
+CS & ECE undergrad building software, tools, and small experiments.
 
-<!--
-**ESAK9781/ESAK9781** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Most of my projects live on **[elislab.dev](https://elislab.dev)** — each deployed to its own `*.elislab.dev` subdomain.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Focus**
+- **Agentic AI** — autonomous tool-using agents, multi-step workflows, and practical LLM systems
+- **Digital Electronics** — digital logic, microcontrollers, hardware architecture, and embedded interfaces
+- **Automation** — scripting, repeatable pipelines, and software that removes manual busywork
+
+**Links**
+- [elislab.dev](https://elislab.dev) — searchable project registry
+- [elislab.dev/downloads](https://elislab.dev/downloads.html) — cross-platform desktop releases
+- [elislab.dev/about](https://elislab.dev/about.html) — more about the lab
