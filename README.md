@@ -2,7 +2,7 @@
 
 CS & ECE undergrad building software, tools, and small experiments.
 
-Most of my projects live on **[elislab.dev](https://elislab.dev)** — each deployed to its own `*.elislab.dev` subdomain.
+Most of my latest projects live on **[elislab.dev](https://elislab.dev)** — each deployed to its own `*.elislab.dev` subdomain.
 
 ---
 
